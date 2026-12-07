@@ -2,7 +2,7 @@
 
 **A comparative study on telecom and banking data**
 
-Data Mining semester project by **Azizullah Asad** (24F-DS-124), Dawood University of Engineering and Technology, Karachi. Submitted to Sir Muhammad Hussain.
+Data Mining semester project.
 
 ## Project overview
 
