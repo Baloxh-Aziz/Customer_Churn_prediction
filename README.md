@@ -3,7 +3,8 @@
 **A comparative study on telecom and banking data**
 
 Data Mining semester project.
-[Live](https://customer-churn-prediction-projec.streamlit.app/)
+
+👉[Live](https://customer-churn-prediction-projec.streamlit.app/)
 ## Project overview
 
 The goal is to predict whether a customer will leave a company (churn), compare 8 machine learning models on two industries, and find the factors that influence churn.
